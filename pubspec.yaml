@@ -1,0 +1,35 @@
+name: enmaz_data_logger
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.5+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  get: ^4.6.5
+  google_fonts: ^4.0.3
+  flutter_barcode_scanner: ^2.0.0
+  responsive_builder: ^0.7.1
+  plugin_wifi_connect: ^1.0.3
+  intl: ^0.19.0
+  dio: ^5.4.1
+  path_provider: ^2.1.4
+  share_plus: ^11.0.0
+  syncfusion_flutter_charts: ^26.2.14
+  skeletonizer: ^2.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
